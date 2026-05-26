@@ -1,6 +1,6 @@
 # YIP Online — E-Commerce Assignment, Built by Blencode - Blessing Paul
 
-A full-featured e-commerce web application built with **Laravel 10**, **Blade**, **MySQL**, and **Paystack** payments, developed as a job interview assignment for YIP.
+A full-featured e-commerce web application built with **Laravel 11+**, **Blade**, **MySQL**, and **Paystack** payments, developed as a job interview assignment for YIP.
 
 ---
 
