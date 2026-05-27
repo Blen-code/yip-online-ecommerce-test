@@ -153,7 +153,7 @@ YipEcommerce/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/yip-online.git
+git clone https://github.com/Blen-code/yip-online-ecommerce-test.git
 cd yip-online
 
 # 2. Install PHP dependencies
@@ -232,6 +232,8 @@ Use Paystack's test card details during development:
 - **OTP:** `123456`
 
 ---
+
+Visit Live Test URL: https://yip-online-ecommerce-test-production.up.railway.app/
 
 ## License
 
